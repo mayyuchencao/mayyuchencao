@@ -8,11 +8,11 @@ I’m a Computer Science student at the University of Waterloo with interests in
 
 About Me
 
-* 🎓 Studying Honours Computer Science with a minor in Statistics at the University of Waterloo
-* 💼 AI Software Developer Co-op at CIBC
-* 💡 Interested in building reliable, practical, and user-focused software
-* 🌱 Passionate about applying AI and ML to meaningful, real-world projects
+* Studying Honours Computer Science with a minor in Statistics at the University of Waterloo
+* Incoming Software Engineer Intern @ BMO Capital Markets | Prev AI Software Engineer Intern @ CIBC
+* Interested in building reliable, practical, and user-focused software
+* Passionate about applying AI and ML to meaningful, real-world projects
 
 
 Feel free to reach out!  
-✉️ may.cao@uwaterloo.ca
+📧 may.cao@uwaterloo.ca
